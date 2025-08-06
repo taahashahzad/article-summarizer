@@ -1,0 +1,4 @@
+langchain-openai
+langchain-community
+newspaper3k
+python-dotenv
